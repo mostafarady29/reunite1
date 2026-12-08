@@ -18,4 +18,3 @@ Each area has its own README with the knowledge that matters when working there.
 ## Guiding idea
 
 Reunite should feel less like a database and more like a thoughtful noticeboard: information is structured enough to be useful, private enough to be handled responsibly, and human enough to invite help.
-
